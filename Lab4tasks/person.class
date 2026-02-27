@@ -1,0 +1,50 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+package Lab4tasks;
+
+public class person {
+   private String firstName;
+   private String lastName;
+   private String gender;
+
+   public person(String var1, String var2, String var3) {
+      this.firstName = var1;
+      this.lastName = var2;
+      this.gender = var3;
+   }
+
+   public String getFirstName() {
+      return this.firstName;
+   }
+
+   public String getLastName() {
+      return this.lastName;
+   }
+
+   public String getGender() {
+      return this.gender;
+   }
+
+   public void setFirstName(String var1) {
+      this.firstName = var1;
+   }
+
+   public void setLastName(String var1) {
+      this.lastName = var1;
+   }
+
+   public void setGender(String var1) {
+      this.gender = var1;
+   }
+
+   public String toString() {
+      return "Person[firstName=" + this.firstName + ", lastName=" + this.lastName + ", gender=" + this.gender + "]";
+   }
+
+   public boolean equals(person var1) {
+      if (var1 == null) {
+         return false;
+      } else {
+         return this.firstName.equals(var1.firstName) && this.lastName.equals(var1.lastName) && this.gender.equals(var1.gender);
+      }
+   }
+}
